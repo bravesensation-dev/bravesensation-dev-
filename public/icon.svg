@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#grad)" />
+  <!-- Sheep silhouette / face -->
+  <g transform="translate(256, 230) scale(1.3)">
+    <!-- Ears -->
+    <path d="M-60,-20 C-90,-40 -100,-10 -75,10 C-60,20 -50,0 -40,-10 Z" fill="#f8fafc" />
+    <path d="M60,-20 C90,-40 100,-10 75,10 C60,20 50,0 40,-10 Z" fill="#f8fafc" />
+    <!-- Fluffy cloud wool -->
+    <circle cx="-50" cy="10" r="40" fill="#ffffff" />
+    <circle cx="50" cy="10" r="40" fill="#ffffff" />
+    <circle cx="-30" cy="-35" r="38" fill="#ffffff" />
+    <circle cx="30" cy="-35" r="38" fill="#ffffff" />
+    <circle cx="0" cy="-45" r="42" fill="#ffffff" />
+    <circle cx="0" cy="25" r="45" fill="#ffffff" />
+    <circle cx="-60" cy="-15" r="30" fill="#ffffff" />
+    <circle cx="60" cy="-15" r="30" fill="#ffffff" />
+    <!-- Head face -->
+    <path d="M-30,-20 Q0,-35 30,-20 Q35,25 0,45 Q-35,25 -30,-20 Z" fill="#1e293b" />
+    <!-- Eyes -->
+    <circle cx="-12" cy="0" r="4" fill="#ffffff" />
+    <circle cx="12" cy="0" r="4" fill="#ffffff" />
+    <circle cx="-12" cy="0" r="2" fill="#0f172a" />
+    <circle cx="12" cy="0" r="2" fill="#0f172a" />
+    <!-- Muzzle / Nose -->
+    <path d="M-5,20 L5,20 L0,26 Z" fill="#94a3b8" />
+    <!-- Yellow Ear Tag -->
+    <polygon points="-75,-5 -65,-12 -60,-2 -70,5" fill="#f59e0b" />
+    <circle cx="-67.5" cy="-5" r="1.5" fill="#1e293b" />
+  </g>
+  <text x="256" y="445" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="44" fill="#ffffff" text-anchor="middle" letter-spacing="3">OVIGEST</text>
+</svg>

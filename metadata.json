@@ -1,0 +1,10 @@
+{
+  "name": "Remix_1 GestOvina 1.2",
+  "description": "Sistema de gestão de natalidade de borregos, registo por fotografia do brinco da ovelha mãe, controlo de adoção/amamentação e mortalidade infantil.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
